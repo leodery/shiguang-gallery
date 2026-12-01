@@ -1,0 +1,33 @@
+{
+  "base_sha256": "b6e6f26fef0eb8991f96d34a809841ce1f40a622821d536d2e41253780486465",
+  "output_sha256": "33deaee55910e48bcb561537c655c9498e8140a0fe1bef6b145f20e4c179c099",
+  "added_dex": "classes3.dex",
+  "retained_entries": 882,
+  "method": "Retain official offline WithML arm64 APK payload; compile and add independent Java review activity; rebuild manifest and re-sign. Not a full upstream Gradle build.",
+  "zip_crc_pass": true,
+  "preserved_payload_entries": 882,
+  "preserved_models": [
+    "assets/arcface.onnx",
+    "assets/mobile_sam_image_encoder.onnx",
+    "assets/sam_mask_decoder_single.onnx",
+    "assets/textual_quant.onnx",
+    "assets/version-RFB-320.onnx",
+    "assets/visual_quant.onnx"
+  ],
+  "base_models_bytes": 335066688,
+  "new_review_dex_bytes": 96012,
+  "tests": {
+    "manifest_source_tests": 7,
+    "typed_binary_manifest_tests": 6,
+    "pure_java_policy_and_grouping_assertions": 20
+  },
+  "device_tested": false,
+  "full_upstream_gradle_rebuilt": false,
+  "has_internet_permission": false,
+  "version_name": "5.2.2-shiguang.1",
+  "version_code": "5220141",
+  "date": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "device": "vivo X200s (not yet runtime-tested)",
+  "installation_note": "Different signing key from official ReFra; identical package name. Cannot overwrite official installation; back up settings and any private vault before any user-initiated switch. No automatic uninstall performed."
+}

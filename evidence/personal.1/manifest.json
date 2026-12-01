@@ -1,0 +1,25 @@
+{
+  "version": "personal.1",
+  "summary": "ReFra独立整理入口、相似组与大图对比",
+  "source_archive": "ReFra-拾光整理-5.2.2-personal.1-新增模块源码与构建脚本.zip",
+  "source_sha256": "13ceee6291f7fe06beececd6e26e16874f4170d20bc1552cfee8d21ff2c98605",
+  "source_files": 21,
+  "artifacts": [
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.1-arm64.apk",
+      "bytes": 371718813,
+      "sha256": "33deaee55910e48bcb561537c655c9498e8140a0fe1bef6b145f20e4c179c099"
+    },
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.1-安装与使用说明.txt",
+      "bytes": 7533,
+      "sha256": "ad026d5640d515cdf70b0f409a0e13c7d07e33f0d5e8c979b05b0bc5cc4628ae"
+    },
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.1-验证记录.json",
+      "bytes": 1467,
+      "sha256": "6666685857a49461e2a22f486563de0f313996a30dc27fe8cf2044335bdbc6a8"
+    }
+  ],
+  "history_note": "Imported now from preserved delivery archives; not original development-time Git history. APK binaries are not uploaded; their original digests are retained."
+}

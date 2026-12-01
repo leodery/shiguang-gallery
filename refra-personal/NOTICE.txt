@@ -1,0 +1,21 @@
+ReFra Personal Review / ReFra 拾光整理
+Personal modification dated 2026-11-30. Not an official ReFra release.
+
+Based on ReFra 5.2.2 by IacobIonut01 and contributors.
+Upstream: https://github.com/IacobIonut01/ReFra/tree/5.2.2
+Upstream code license: Apache License 2.0 (included).
+The official offline-WithML arm64 APK's original DEX, resources, model assets,
+native libraries and third-party notices are retained. No model retraining.
+
+Added independently source-compiled Java review activity and helper classes:
+cn.shiguang.refra.*. These additions are provided under Apache License 2.0.
+Changes: grouped similar-photo review; swipe/zoom/keep controls; manual local
+labels and review flags; image share receiver with original-identity checks;
+read-only and motion-photo cleanup protection; modified Android manifest;
+new private signing key (not distributed with source).
+
+This build is a source-built extension added to the official binary payload,
+not a complete rebuild of the upstream Gradle/C++ project. Full source of the
+extension and the reproducible packaging script accompany this delivery.
+Existing third-party model and library licenses continue to apply.
+No endorsement by the original authors is implied. Provided AS IS.
