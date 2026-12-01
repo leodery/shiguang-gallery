@@ -1,0 +1,17 @@
+/build/
+/signing/
+__pycache__/
+*.py[cod]
+*.class
+*.apk
+*.aab
+*.p12
+*.jks
+*.keystore
+.env
+.env.*
+!.env.example
+/local.properties
+/.idea/
+*.onnx
+*.bin

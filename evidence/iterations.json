@@ -1,0 +1,56 @@
+{
+  "history_type": "reconstructed_from_preserved_delivery_archives",
+  "commits": [
+    {
+      "version": "0.1.0",
+      "sha": "e13cb855605495efc76e246f029947fe1d5844eb",
+      "tree": "d888510f32a61ce45712729103433792efb8ed83"
+    },
+    {
+      "version": "0.2.0",
+      "sha": "38a52175836bd588ea172d0db42cbafdef05e51c",
+      "tree": "fb0d616d64eddf89bcfd213704b8f415e55eb5f6"
+    },
+    {
+      "version": "0.3.1",
+      "sha": "80425402d8b153a216c7052a68565349b75cf570",
+      "tree": "f7fe43403a5cd66236668e45b793238cbfcd5062"
+    },
+    {
+      "version": "personal.1",
+      "sha": "4f2d9c3cf44c282c5c46244e4d27fc8cf72d5e7f",
+      "tree": "d32da03fdf7b73070c0780af9038e774a0e88f74"
+    },
+    {
+      "version": "personal.2",
+      "sha": "8f5e3e34883061d654ab59809b9139abffb61c38",
+      "tree": "354607efd805ab2674122d4209925cf870af80d3"
+    },
+    {
+      "version": "personal.3",
+      "sha": "3de83dadcc164ef8100281d2dbf8d30541a57496",
+      "tree": "10e9de157a1eec9b91d34df5df3cf763a5a35cf1"
+    },
+    {
+      "version": "personal.4",
+      "sha": "f7ad99ef8997494c8481a5f34bed827e6fb98275",
+      "tree": "5dcf60f0fb7c06cde9eccbfaedf648ac15fe97c5"
+    },
+    {
+      "version": "personal.5",
+      "sha": "4861c38a01f419091e180d1a4d8f7eebe4fcd1b1",
+      "tree": "8b8554f73aab2115f7ff4d0fef02c0d4931a1f2a"
+    },
+    {
+      "version": "personal.6",
+      "sha": "ff5ea039c1c2e5759349a29265f4bb5a037bf02d",
+      "tree": "a9e86c4f055511f2934e4aa6a3351b11c15f359a"
+    },
+    {
+      "version": "personal.7",
+      "sha": "b3e1f5a59f9768aad9d38119ed3861854abcebf4",
+      "tree": "5001c27271ab569944486d97d065a8f14054a9d2"
+    }
+  ],
+  "apk_binaries_uploaded": false
+}
