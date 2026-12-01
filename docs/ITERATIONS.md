@@ -15,4 +15,12 @@
 | personal.6 | [ff5ea039](https://github.com/leodery/shiguang-gallery/commit/ff5ea039c1c2e5759349a29265f4bb5a037bf02d) | [source.zip](../evidence/personal.6/source.zip) | [manifest.json](../evidence/personal.6/manifest.json) |
 | personal.7 | [b3e1f5a5](https://github.com/leodery/shiguang-gallery/commit/b3e1f5a59f9768aad9d38119ed3861854abcebf4) | [source.zip](../evidence/personal.7/source.zip) | [manifest.json](../evidence/personal.7/manifest.json) |
 
-每版 evidence 目录保存原始源码 ZIP、使用说明、现存验证记录以及交付 APK 的 SHA-256。旧安装包二进制未上传；不能仅靠摘要重新下载它们。当前 main 的代码为 personal.7。测试记录中的电脑端检查不等于 vivo 实机验证。
+每版 evidence 目录保存原始源码 ZIP、使用说明、现存验证记录以及交付 APK 的 SHA-256。旧安装包二进制未上传；不能仅靠摘要重新下载它们。当前 main 的代码为 personal.8。测试记录中的电脑端检查不等于 vivo 实机验证。
+
+## 后续实际开发提交
+
+| 版本 | 代码提交 | 源码包 | 验证与交付摘要 |
+|---|---|---|---|
+| personal.8 | [57b1dba6](https://github.com/leodery/shiguang-gallery/commit/57b1dba6ad1b12a3b05ed975692ebc9f286d9ce8) | [source.zip](../evidence/personal.8/source.zip) | [manifest.json](../evidence/personal.8/manifest.json) |
+
+personal.8 为本次实际开发提交：照片滑选/取消、边缘滚动、自己/朋友/家人明确登记的人脸特征匹配。保留合照与200张试分类。内部打包修订最终交付为 r3；未把中间构建当作独立历史版本。人脸模板与照片未上传，APK本体也未上传。电脑模型样例检查不等于用户本人或Android实机验证。

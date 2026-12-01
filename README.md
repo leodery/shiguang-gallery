@@ -24,7 +24,7 @@ Windows、Python 3、JDK 17、Android Platform 35、Build Tools 35.0.1；封装�
 先自行下载官方 ReFra 5.2.2 offline WithML arm64 APK，再运行：
 
 ```powershell
-python build_personal.py --base C:/path/official.apk --java-home C:/path/jdk17 --build-tools C:/path/build-tools/35.0.1 --android-jar C:/path/platforms/android-35/android.jar --output C:/path/ReFra-personal7.apk
+python build_personal.py --base C:/path/official.apk --java-home C:/path/jdk17 --build-tools C:/path/build-tools/35.0.1 --android-jar C:/path/platforms/android-35/android.jar --output C:/path/ReFra-personal8.apk
 ```
 
 构建脚本验证官方发布者证书，首次构建会在本机生成个人签名密钥。密钥必须自行安全保管，**不要提交 `signing/`**。不同签名无法覆盖安装：自行新建密钥打出的 APK 不能覆盖此前个人版安装包。
@@ -39,7 +39,7 @@ python build_personal.py --base C:/path/official.apk --java-home C:/path/jdk17 -
 
 仓库不包含用户照片、个人纠错数据库、签名密钥、密码、API 密钥、构建缓存或官方模型权重。当前安装包约372MB，应通过 GitHub Release 附件分发，不放进 Git 历史。
 
-迭代证据见 [版本提交索引](docs/ITERATIONS.md)。历史依据现存交付包重建，提交日期为上传日期。
+迭代证据见 [版本提交索引](docs/ITERATIONS.md)。早期10版历史依据现存交付包重建；personal.8 是后续实际开发提交，详见版本索引。
 
 ## 人脸与滑选验收边界
 
