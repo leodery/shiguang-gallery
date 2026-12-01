@@ -1,0 +1,25 @@
+{
+  "version": "personal.3",
+  "summary": "分类文件夹实体移动、操作日志与恢复",
+  "source_archive": "ReFra-拾光整理-5.2.2-personal.3-新增模块源码与构建脚本.zip",
+  "source_sha256": "e800c45bad72c8d8ac8917bced0b74f2c00b484b2b669069fdc6a4fc198aa01b",
+  "source_files": 32,
+  "artifacts": [
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.3-实体相册移动使用说明.txt",
+      "bytes": 1312,
+      "sha256": "17deca205e9db7e13e6e2fac9c0041ea507ba45e454009a7c4d3901aa8efabd2"
+    },
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.3-实体相册移动版-arm64.apk",
+      "bytes": 371763956,
+      "sha256": "ef9ac259274d907e31a2906807641d9fd3ed224210483db2e5966485861e33bb"
+    },
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.3-实体移动验证记录.json",
+      "bytes": 988,
+      "sha256": "4d6739305fe246023f455dbb3862096313d9bf548aa9865ab0bd56c256c0b597"
+    }
+  ],
+  "history_note": "Imported now from preserved delivery archives; not original development-time Git history. APK binaries are not uploaded; their original digests are retained."
+}

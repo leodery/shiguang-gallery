@@ -81,7 +81,7 @@ def merge(original,overlay):
             if text not in first:first[text]=len(merged_strings);merged_strings.append(text)
             index=first[text]
         mapping[i]=index
-    version='5.2.2-shiguang.2'
+    version='5.2.2-shiguang.3'
     if version not in first:first[version]=len(merged_strings);merged_strings.append(version)
     activity=[];depth=0
     for kind,node in extra:
@@ -102,7 +102,7 @@ def merge(original,overlay):
                 if name=='versionName':
                     U32.pack_into(data,offset+8,first[version]);data[offset+15]=3;U32.pack_into(data,offset+16,first[version])
                 elif name=='versionCode':
-                    U32.pack_into(data,offset+8,NONE);data[offset+15]=0x10;U32.pack_into(data,offset+16,5220142)
+                    U32.pack_into(data,offset+8,NONE);data[offset+15]=0x10;U32.pack_into(data,offset+16,5220143)
             node=bytes(data)
         elif kind==0x103 and base_strings[U32.unpack_from(node,20)[0]]=='application':
             if inserted:raise ValueError('Multiple application nodes')

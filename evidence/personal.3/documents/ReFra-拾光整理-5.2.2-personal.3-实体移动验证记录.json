@@ -1,0 +1,20 @@
+{
+  "base_sha256": "b6e6f26fef0eb8991f96d34a809841ce1f40a622821d536d2e41253780486465",
+  "output_sha256": "ef9ac259274d907e31a2906807641d9fd3ed224210483db2e5966485861e33bb",
+  "added_dex": "classes3.dex",
+  "retained_entries": 882,
+  "method": "Retain official offline WithML arm64 APK payload; compile and add independent Java review activity; rebuild manifest and re-sign. Not a full upstream Gradle build.",
+  "date": "2026-11-30",
+  "same_signer_as_personal_2": true,
+  "zip_integrity": true,
+  "tests": {
+    "move_policy": 26,
+    "journal_serialization": 3,
+    "source_manifest": 7,
+    "binary_manifest": 6
+  },
+  "limitation": "No Android runtime test. Desktop file adapter tests do not validate vivo MediaStore behavior.",
+  "move_api": "MediaStore.createWriteRequest + RELATIVE_PATH / DISPLAY_NAME",
+  "destination": "Pictures/拾光分类/<类别>/",
+  "supported": "JPEG PNG WebP under DCIM or Pictures; skip motion, uncertain, read-only and collisions"
+}
