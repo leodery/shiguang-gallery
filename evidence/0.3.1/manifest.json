@@ -1,0 +1,31 @@
+{
+  "version": "0.3.1",
+  "summary": "独立版：实况保护、全量队列与多张分组",
+  "source_archive": "拾光相册-0.3.1-源码.zip",
+  "source_sha256": "5f9396ed581fcd0f37ccff105c786feb1e3890c079719a520ea8929256ef51a5",
+  "source_files": 17,
+  "artifacts": [
+    {
+      "file": "拾光相册-0.3.1-使用说明.txt",
+      "bytes": 7870,
+      "sha256": "d1ba7b29c402ef6165306224997520b29682f13be962bae854c30e69a084b789"
+    },
+    {
+      "file": "拾光相册-0.3.1-实况保护与全量分类试用版.apk",
+      "bytes": 66012,
+      "sha256": "3c4ef002bc3f8caee79bdb4c56673582a45cb50e75ad5a2c95a30df59ad6c06b"
+    },
+    {
+      "file": "拾光相册-0.3.1-验证记录.txt",
+      "bytes": 1804,
+      "sha256": "8e9a00e3d8f397c148cc38914b1b5ac7c34b39af2992c1617229e1a2c874eda2"
+    }
+  ],
+  "history_note": "Imported now from preserved delivery archives; not original development-time Git history. APK binaries are not uploaded; their original digests are retained.",
+  "related_0_3_0_binary_without_distinct_source": {
+    "file": "拾光相册-0.3.0-实况保护与全量分类试用版.apk",
+    "bytes": 66012,
+    "sha256": "30d7b6650d78e85ea481595bca9d475bacc185715b6185ededd4524cbf4e306d",
+    "note": "No separate 0.3.0 source archive preserved; no source history fabricated."
+  }
+}

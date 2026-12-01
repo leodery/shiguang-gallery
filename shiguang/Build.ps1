@@ -2,7 +2,7 @@ param(
     [Parameter(Mandatory=$true)][string]$JavaHome,
     [Parameter(Mandatory=$true)][string]$BuildTools,
     [Parameter(Mandatory=$true)][string]$AndroidJar,
-    [string]$OutputApk = "$PSScriptRoot/out/拾光相册-0.2.0.apk"
+    [string]$OutputApk = "$PSScriptRoot/out/拾光相册-0.3.1.apk"
 )
 $ErrorActionPreference = 'Stop'
 Set-Location $PSScriptRoot
