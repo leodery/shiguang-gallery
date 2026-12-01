@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "summary": "独立版：接入AI分类与修图配置",
+  "source_archive": "拾光相册-0.2.0-源码.zip",
+  "source_sha256": "7e6f329bdd15ab8cb1f415e5f8d02503c7222af4723997c3c7c1d21f8edee9d3",
+  "source_files": 12,
+  "artifacts": [
+    {
+      "file": "拾光相册-0.2.0-AI接入试用版.apk",
+      "bytes": 57820,
+      "sha256": "b3b4ad2937bb03556f393852573ee20d221858b05ff9d6f0329be5a5bc94458f"
+    },
+    {
+      "file": "拾光相册-0.2.0-API配置与使用说明.txt",
+      "bytes": 6955,
+      "sha256": "7c1598eb814af274189dc3c4f513f5be97a730e8b8c50de1517b199ab6610c20"
+    },
+    {
+      "file": "拾光相册-0.2.0-验证记录.txt",
+      "bytes": 1577,
+      "sha256": "b0e3d07de47f2befa7eb14ca388f8b9f72b45ebbee870855dcc48fb4989e0ed8"
+    }
+  ],
+  "history_note": "Imported now from preserved delivery archives; not original development-time Git history. APK binaries are not uploaded; their original digests are retained."
+}
