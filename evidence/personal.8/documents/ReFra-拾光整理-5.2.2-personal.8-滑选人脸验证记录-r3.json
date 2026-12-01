@@ -1,0 +1,42 @@
+{
+  "base_sha256": "b6e6f26fef0eb8991f96d34a809841ce1f40a622821d536d2e41253780486465",
+  "output_sha256": "a5f1f00126e8879039b109ec4689558d45ced4d45c877bbee70f003652dd027f",
+  "added_dex": "classes3.dex",
+  "retained_entries": 882,
+  "method": "Retain official offline WithML arm64 APK payload; compile and add independent Java review activity; rebuild manifest and re-sign. Not a full upstream Gradle build.",
+  "version": "personal.8",
+  "date": "2026-12-01",
+  "same_signer_as_personal_7": true,
+  "drag_face_checks": 31,
+  "batch_people_regression_checks": 33,
+  "pilot_regression_checks": 21,
+  "manifest_checks": 13,
+  "face_model_sha256": {
+    "arcface.onnx": "ffe014a45c9488506719d37fd578ece6661bb385535b36e8039975fa5d4683db",
+    "version-RFB-320.onnx": "34cd7e60aeff28744c657de7a3dc64e872d506741de66987f3426f2b79f88017"
+  },
+  "real_face_inference": {
+    "detected_first": 1,
+    "detected_second": 1,
+    "same_image_cosine": 0.9999999403953552,
+    "mild_brightness_cosine": 0.9907955527305603,
+    "different_person_cosine": 0.16508015990257263,
+    "threshold": 0.65,
+    "blank_faces": 0,
+    "limitation": "Two public people, same-image brightness transform; not independent user identity accuracy or Android execution."
+  },
+  "face_sources": {
+    "implementation": "https://github.com/IacobIonut01/ReFra/blob/5.2.2/app/src/main/kotlin/com/dot/gallery/core/ml/FaceHelper.kt",
+    "samples": "https://github.com/opencv/opencv/tree/master/samples/data"
+  },
+  "face_privacy": "AtomicFile in getNoBackupFilesDir; no raw face images, no upload, no automatic template reinforcement",
+  "recognition_threshold": 0.65,
+  "role_margin": 0.08,
+  "all_face_suggestions_need_review": true,
+  "limitations": [
+    "No Android gesture, edge-scroll, model execution, persistence or visual runtime test",
+    "Two public people and same-image brightness transform do not validate user identity accuracy",
+    "No landmark alignment beyond upstream expanded face box",
+    "Small, filtered, occluded and side faces may fail; unknown roles not inferred as friends/family"
+  ]
+}

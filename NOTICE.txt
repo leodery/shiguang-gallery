@@ -31,3 +31,5 @@ Revision personal.5: full content SHA256 duplicate candidates, inset visual desc
 Revision personal.6: batch photo selection with protected-image/group/limit checks; user-labelled people subcategories and nested destinations; stateful outlined/ripple buttons and actionable history rows. No new identity recognition model.
 
 Revision personal.7: persisted 200-photo pilot, grouped and selected confirmations saved as correction examples, release gate, remainder pass epoch/resume, focused review and explicit failed-sample replacement. No encoder weight update.
+
+Revision personal.8: drag-to-select with edge scrolling and gesture rollback; family role and backward-compatible friends label; explicit on-device face registration and bundled UltraFace/ArcFace inference. FaceEngine preprocessing adapted from ReFra FaceHelper.kt, Copyright 2023-2026 IacobIacob01, Apache-2.0. Face templates and images never distributed.

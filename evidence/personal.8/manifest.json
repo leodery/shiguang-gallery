@@ -1,0 +1,37 @@
+{
+  "version": "personal.8",
+  "source_archive": "ReFra-拾光整理-5.2.2-personal.8-新增模块源码与构建脚本-r3.zip",
+  "source_sha256": "9c74db76519dd9c8d863ed21ead170bf5b266ae69bcc64385eed61aaefd5f59d",
+  "source_files": 55,
+  "artifacts": [
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.8-滑选与本机人脸识别版-r3-arm64.apk",
+      "bytes": 371796812,
+      "sha256": "a5f1f00126e8879039b109ec4689558d45ced4d45c877bbee70f003652dd027f"
+    },
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.8-滑选与人脸登记使用说明-r3.txt",
+      "bytes": 2280,
+      "sha256": "d84c27027d719d3af5aec344e59393b4ac31e32936501491fcf97356d0cc0a82"
+    },
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.8-滑选人脸验证记录-r3.json",
+      "bytes": 2121,
+      "sha256": "8ef63af7e0fee797ab9afb2aa4557e4228a3c82ed31ed03ae6ae23f1135532f7"
+    },
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.8-新增模块源码与构建脚本-r3.zip",
+      "bytes": 149832,
+      "sha256": "9c74db76519dd9c8d863ed21ead170bf5b266ae69bcc64385eed61aaefd5f59d"
+    }
+  ],
+  "apk_binaries_uploaded": false,
+  "base_commit": "646b9dc378a00d2f2ed863c3e236585d8e0040d9",
+  "history_type": "current_development_commit",
+  "features": [
+    "drag-to-select and deselect, edge scroll and cancellation rollback",
+    "explicit local UltraFace/ArcFace enrollment for self/friends/family",
+    "no-backup private face templates, unknown identity review"
+  ],
+  "runtime_limitation": "No Android device gesture or recognition test; public sample desktop tests only"
+}
