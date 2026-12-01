@@ -1,0 +1,177 @@
+{
+  "base_sha256": "b6e6f26fef0eb8991f96d34a809841ce1f40a622821d536d2e41253780486465",
+  "output_sha256": "33e41a60d6b79c7a059d6e72b4218cb351a2565acaa0728308c061c1c1c3aeca",
+  "added_dex": "classes3.dex",
+  "retained_entries": 882,
+  "method": "Retain official offline WithML arm64 APK payload; compile and add independent Java review activity; rebuild manifest and re-sign. Not a full upstream Gradle build.",
+  "date": "2026-12-01",
+  "same_signer_as_personal_5": true,
+  "correction_logic_checks": 14,
+  "manifest_checks": 13,
+  "categories": [
+    "人物",
+    "风景照",
+    "美食",
+    "宠物动物",
+    "文档票据",
+    "交通工具",
+    "聊天记录",
+    "花草植物",
+    "电子产品",
+    "服饰物品"
+  ],
+  "encoder_weights_changed": false,
+  "learning": {
+    "method": "nearest corrected example cosine >=0.94, competing label gap >=0.04, exclude current signature",
+    "all_learned_predictions_need_review": true,
+    "storage": "device private preferences, disposable feature cache; no raw photo copies",
+    "undo": "remove sample, preserve manual labels, explicitly rerun nonmanual results",
+    "upgrade": "old automatic predictions flagged for review until recalculated"
+  },
+  "real_model_samples": [
+    {
+      "sample": "tiger.jpg",
+      "top3": [
+        {
+          "category": "宠物动物",
+          "score": 0.15716
+        },
+        {
+          "category": "人物",
+          "score": 0.15424
+        },
+        {
+          "category": "服饰物品",
+          "score": 0.13564
+        }
+      ],
+      "expected": "宠物动物",
+      "correct_top1": true,
+      "review": true
+    },
+    {
+      "sample": "cats.jpg",
+      "top3": [
+        {
+          "category": "宠物动物",
+          "score": 0.201
+        },
+        {
+          "category": "人物",
+          "score": 0.18029
+        },
+        {
+          "category": "服饰物品",
+          "score": 0.17702
+        }
+      ],
+      "expected": "宠物动物",
+      "correct_top1": true,
+      "review": true
+    },
+    {
+      "sample": "synthetic-receipt.png",
+      "top3": [
+        {
+          "category": "聊天记录",
+          "score": 0.23972
+        },
+        {
+          "category": "文档票据",
+          "score": 0.22609
+        },
+        {
+          "category": "人物",
+          "score": 0.2196
+        }
+      ],
+      "expected": "文档票据",
+      "correct_top1": false,
+      "review": true
+    }
+  ],
+  "portrait_regression": {
+    "case": "user supplied filtered portrait; image region only",
+    "model_top3": [
+      {
+        "label": "人物",
+        "score": 0.22716363596651645
+      },
+      {
+        "label": "宠物动物",
+        "score": 0.21640885506896904
+      },
+      {
+        "label": "服饰物品",
+        "score": 0.2088847623052207
+      }
+    ],
+    "slight_crop_similarity": 0.9430097341537476,
+    "single_example_threshold": 0.94,
+    "learning_accepts_slight_crop": true,
+    "limitation": "same-source crop regression, not unseen people generalization; no raw private image packaged"
+  },
+  "limitations": [
+    "No Android device or emulator runtime tests",
+    "Synthetic receipt still top1 chat, but marked for review",
+    "Portrait regression is same-source crop, not unseen-photo validation",
+    "No learned memory export; clearing app data or uninstalling loses memory"
+  ],
+  "similarity_feedback_checks": 30,
+  "prior_grouping_protection_checks": 20,
+  "photo_variants": {
+    "cases": [
+      {
+        "case": "recompressed",
+        "matched": true,
+        "expected": true
+      },
+      {
+        "case": "mild brightness",
+        "matched": true,
+        "expected": true
+      },
+      {
+        "case": "ten percent crop",
+        "matched": true,
+        "expected": true
+      },
+      {
+        "case": "different animal",
+        "matched": false,
+        "expected": false
+      },
+      {
+        "case": "unrelated receipt",
+        "matched": false,
+        "expected": false
+      }
+    ],
+    "limitation": "Pillow approximation, not Android ImageDecoder/Bitmap runtime"
+  },
+  "similarity": {
+    "exact": "complete SHA256 streams on known equal-length files, original metadata rechecked",
+    "near": "full-frame and 5 percent inset descriptors, dHash + aspect + color + luminance",
+    "feedback": "explicit same-pair memory only, no generalized model training",
+    "constraints": "negative pair veto on entire component merge; positive pair before automatic links",
+    "stale_choices": "feedback invalidates groups and withdraws pending-trash choices in current scope",
+    "performance_test": "9000 synthetic descriptors; not a vivo benchmark"
+  },
+  "batch_cleanup_and_people_checks": 29,
+  "folder_policy_regression_checks": 26,
+  "people_categories": [
+    "人物/我自己",
+    "人物/我的朋友",
+    "人物/我们的合照"
+  ],
+  "people_identity_model_added": false,
+  "batch_cleanup": "explicit selection -> protected/group/500 checks -> pending review -> system trash request",
+  "ui_changes": [
+    "outlined secondary buttons",
+    "explicit state colors",
+    "ripple feedback",
+    "standard typeface on buttons",
+    "actionable bordered history rows"
+  ],
+  "ui_runtime_tested": false
+}

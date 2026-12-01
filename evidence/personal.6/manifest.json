@@ -1,0 +1,25 @@
+{
+  "version": "personal.6",
+  "summary": "多选清理、人物子类与按钮反馈",
+  "source_archive": "ReFra-拾光整理-5.2.2-personal.6-新增模块源码与构建脚本.zip",
+  "source_sha256": "ec38abc21d9e9be26d45c99c96714a8d014d5859450354e32e31ec9bf2ff244d",
+  "source_files": 43,
+  "artifacts": [
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.6-多选人物使用说明.txt",
+      "bytes": 1958,
+      "sha256": "bf892ed3788ddbb35436f601d167a6824eeb1fd5f4ccb3dc87ea86514196f88e"
+    },
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.6-多选人物分类版-arm64.apk",
+      "bytes": 371780340,
+      "sha256": "33e41a60d6b79c7a059d6e72b4218cb351a2565acaa0728308c061c1c1c3aeca"
+    },
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.6-多选人物验证记录.json",
+      "bytes": 5412,
+      "sha256": "8c51fbbc470d11181060597c843a731dc1225895a78660d8550c4ffd2801cd31"
+    }
+  ],
+  "history_note": "Imported now from preserved delivery archives; not original development-time Git history. APK binaries are not uploaded; their original digests are retained."
+}
