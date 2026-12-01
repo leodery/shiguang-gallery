@@ -23,3 +23,5 @@ No endorsement by the original authors is implied. Provided AS IS.
 Personal revision 2: the review module now executes bundled CLIP image inference directly, using precomputed category text embeddings from the same bundled text encoder; adds local progress, automatic tags, pause/resume by cached results, and uncertain-result review. No model retraining.
 
 Personal revision 3: explicit preview and MediaStore write authorization for same-volume physical folder moves; per-file preflight and post-move verification; SQLite intent/result journal; manual recovery of interrupted jobs; guarded restore to original folders; classification-cache migration. No automatic permanent deletion or re-encoding.
+
+Revision personal.4: local correction-example memory, conservative similarity learning, review/history/removal and reclassification; taxonomy and uncertainty changes. No encoder weight training.

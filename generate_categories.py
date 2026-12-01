@@ -8,13 +8,13 @@ import numpy as np
 import onnxruntime as ort
 
 CATEGORIES={
- '人物':['a photo of a person','a portrait of a person','a selfie of a person','a group photo of people'],
- '风景':['a landscape photograph of mountains and a lake','a photo of the sea and a beach','a photo of a sunset in nature','a landscape photograph of a forest'],
+ '人物':['a photo of a person','a portrait of a person','a selfie with animal ears and nose face filters','a screenshot of a video showing a human face'],
+ '风景照':['a landscape photograph of mountains and a lake','a photo of the sea and a beach','a photo of a sunset in nature','a photo of a road and city buildings','a photo of a city street and architecture'],
  '美食':['a photo of food on a plate','a photo of a cooked meal','a photo of a cake and dessert','a photo of drinks on a table'],
  '宠物动物':['a photo of a pet dog','a photo of a pet cat','a photo of a wild animal','a photo of a bird'],
  '文档票据':['a photo of a printed document','a photo of a receipt','a photo of a book page with text','a photo of a handwritten note'],
- '交通工具':['a photo of a car','a photo of a train','a photo of an airplane','a photo of a bicycle'],
- '建筑街景':['a photo of a building','a photo of a city street','a photo of a room interior','a photo of architecture'],
+ '交通工具':['a close up photo of a car','a close up photo of a train','a close up photo of an airplane','a close up photo of a bicycle'],
+ '聊天记录':['a mobile messaging app interface with green and white chat bubbles','a phone screen showing a conversation in chat bubbles','a screenshot of wechat chat bubbles and user avatars','a screenshot of a messaging app with user avatars'],
  '花草植物':['a photo of flowers','a photo of a plant','a close up photo of leaves','a photo of a garden'],
  '电子产品':['a photo of a laptop computer','a photo of a mobile phone','a photo of a camera','a photo of electronic devices'],
  '服饰物品':['a photo of clothing','a photo of shoes','a photo of a handbag','a photo of a household object'],

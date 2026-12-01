@@ -1,0 +1,120 @@
+{
+  "base_sha256": "b6e6f26fef0eb8991f96d34a809841ce1f40a622821d536d2e41253780486465",
+  "output_sha256": "739e3ab8311b5d76706199952918a567685e133e0ff4b27a25fa1e9c0af56663",
+  "added_dex": "classes3.dex",
+  "retained_entries": 882,
+  "method": "Retain official offline WithML arm64 APK payload; compile and add independent Java review activity; rebuild manifest and re-sign. Not a full upstream Gradle build.",
+  "date": "2026-11-30",
+  "same_signer_as_personal_3": true,
+  "correction_logic_checks": 14,
+  "manifest_checks": 13,
+  "categories": [
+    "人物",
+    "风景照",
+    "美食",
+    "宠物动物",
+    "文档票据",
+    "交通工具",
+    "聊天记录",
+    "花草植物",
+    "电子产品",
+    "服饰物品"
+  ],
+  "encoder_weights_changed": false,
+  "learning": {
+    "method": "nearest corrected example cosine >=0.94, competing label gap >=0.04, exclude current signature",
+    "all_learned_predictions_need_review": true,
+    "storage": "device private preferences, disposable feature cache; no raw photo copies",
+    "undo": "remove sample, preserve manual labels, explicitly rerun nonmanual results",
+    "upgrade": "old automatic predictions flagged for review until recalculated"
+  },
+  "real_model_samples": [
+    {
+      "sample": "tiger.jpg",
+      "top3": [
+        {
+          "category": "宠物动物",
+          "score": 0.15716
+        },
+        {
+          "category": "人物",
+          "score": 0.15424
+        },
+        {
+          "category": "服饰物品",
+          "score": 0.13564
+        }
+      ],
+      "expected": "宠物动物",
+      "correct_top1": true,
+      "review": true
+    },
+    {
+      "sample": "cats.jpg",
+      "top3": [
+        {
+          "category": "宠物动物",
+          "score": 0.201
+        },
+        {
+          "category": "人物",
+          "score": 0.18029
+        },
+        {
+          "category": "服饰物品",
+          "score": 0.17702
+        }
+      ],
+      "expected": "宠物动物",
+      "correct_top1": true,
+      "review": true
+    },
+    {
+      "sample": "synthetic-receipt.png",
+      "top3": [
+        {
+          "category": "聊天记录",
+          "score": 0.23972
+        },
+        {
+          "category": "文档票据",
+          "score": 0.22609
+        },
+        {
+          "category": "人物",
+          "score": 0.2196
+        }
+      ],
+      "expected": "文档票据",
+      "correct_top1": false,
+      "review": true
+    }
+  ],
+  "portrait_regression": {
+    "case": "user supplied filtered portrait; image region only",
+    "model_top3": [
+      {
+        "label": "人物",
+        "score": 0.22716363596651645
+      },
+      {
+        "label": "宠物动物",
+        "score": 0.21640885506896904
+      },
+      {
+        "label": "服饰物品",
+        "score": 0.2088847623052207
+      }
+    ],
+    "slight_crop_similarity": 0.9430097341537476,
+    "single_example_threshold": 0.94,
+    "learning_accepts_slight_crop": true,
+    "limitation": "same-source crop regression, not unseen people generalization; no raw private image packaged"
+  },
+  "limitations": [
+    "No Android device or emulator runtime tests",
+    "Synthetic receipt still top1 chat, but marked for review",
+    "Portrait regression is same-source crop, not unseen-photo validation",
+    "No learned memory export; clearing app data or uninstalling loses memory"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "version": "personal.4",
+  "summary": "本地纠错样本参考学习",
+  "source_archive": "ReFra-拾光整理-5.2.2-personal.4-新增模块源码与构建脚本.zip",
+  "source_sha256": "1027e6a224c27ef069c27b88a0302e66c695f19b3cf8340c1fe944b2357a1156",
+  "source_files": 35,
+  "artifacts": [
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.4-本地纠错学习版-arm64.apk",
+      "bytes": 371768052,
+      "sha256": "739e3ab8311b5d76706199952918a567685e133e0ff4b27a25fa1e9c0af56663"
+    },
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.4-纠错学习使用说明.txt",
+      "bytes": 2135,
+      "sha256": "26b7fe0ff9d8d67adbb20f1dc260235113367f3cc8088bcd57de15067da45f72"
+    },
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.4-纠错学习验证记录.json",
+      "bytes": 3493,
+      "sha256": "f12f325c34338c368098e64ff7115873fe696c81e1d0672d7ea820984ade07f1"
+    }
+  ],
+  "history_note": "Imported now from preserved delivery archives; not original development-time Git history. APK binaries are not uploaded; their original digests are retained."
+}

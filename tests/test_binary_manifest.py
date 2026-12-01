@@ -36,7 +36,7 @@ class BinaryManifestTests(unittest.TestCase):
         added=[n for n in self.new.find('application').findall('activity') if n.get(A('name'))=='cn.shiguang.refra.ReviewActivity'];self.assertEqual(len(added),1)
         self.assertEqual(added[0].get(A('label')),'ReFra 拾光整理')
         self.assertEqual({n.get(A('name')) for n in added[0].iter('action')},{'android.intent.action.MAIN','android.intent.action.SEND','android.intent.action.SEND_MULTIPLE'})
-        self.assertEqual(self.new.get(A('versionName')),'5.2.2-shiguang.3');self.assertEqual(int(self.new.get(A('versionCode')),0),5220143)
+        self.assertEqual(self.new.get(A('versionName')),'5.2.2-shiguang.4');self.assertEqual(int(self.new.get(A('versionCode')),0),5220144)
     def test_utf8_pool_handles_chinese_and_supplementary_characters(self):
         values=['plain','照片分类','𝄞','a'*180];self.assertEqual(strings(pool(values)),values)
     def test_invalid_document_rejected(self):
