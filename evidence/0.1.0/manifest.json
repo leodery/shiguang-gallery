@@ -1,0 +1,20 @@
+{
+  "version": "0.1.0",
+  "summary": "独立版：本地照片浏览、相似图与清理",
+  "source_archive": "拾光相册-0.1.0-源码.zip",
+  "source_sha256": "aa10f2e8d2837b7b6d7fe2fe3bc67d18f3e450cf751ba7f041373ac01a1cc615",
+  "source_files": 7,
+  "artifacts": [
+    {
+      "file": "拾光相册-0.1.0-vivo试用版.apk",
+      "bytes": 37339,
+      "sha256": "80d52c1fa56da500925cd62d141d40529fc60e0d07163400a21bf64f1a377a53"
+    },
+    {
+      "file": "拾光相册-0.1.0-使用说明.txt",
+      "bytes": 4774,
+      "sha256": "3b2294a90ede55cd46754f549e08548f9ffbe81d1cbadef94b89f9af0f554770"
+    }
+  ],
+  "history_note": "Imported now from preserved delivery archives; not original development-time Git history. APK binaries are not uploaded; their original digests are retained."
+}
