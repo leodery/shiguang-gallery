@@ -29,8 +29,8 @@ def modify_manifest(xml):
                     if category.get(android('name'))=='android.intent.category.LAUNCHER':intent.remove(category)
     if not found:raise RuntimeError('Upstream launcher changed; inspect before patching')
     # Honest, human-visible fork version. Never increase upstream minimum SDK.
-    root.set(android('versionName'),'5.2.2-shiguang.6')
-    root.set(android('versionCode'),'5220146')
+    root.set(android('versionName'),'5.2.2-shiguang.7')
+    root.set(android('versionCode'),'5220147')
     if app.find("activity[@{%s}name='cn.shiguang.refra.ReviewActivity']"%NS) is not None:raise RuntimeError('Module already installed')
     activity=ET.SubElement(app,'activity',{android('name'):'cn.shiguang.refra.ReviewActivity',android('label'):'ReFra 拾光整理',android('exported'):'true',android('launchMode'):'singleTop',android('configChanges'):'orientation|screenSize',android('theme'):'@android:style/Theme.Material.Light.NoActionBar',android('enableOnBackInvokedCallback'):'false'})
     launch=ET.SubElement(activity,'intent-filter')

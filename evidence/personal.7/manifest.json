@@ -1,0 +1,25 @@
+{
+  "version": "personal.7",
+  "summary": "先试分200张、集中纠错再分类其余照片",
+  "source_archive": "ReFra-拾光整理-5.2.2-personal.7-新增模块源码与构建脚本.zip",
+  "source_sha256": "b64dcaa2d1ac52942c0a788e7535d1621c7686f36a36d8d5827321ae72924f17",
+  "source_files": 46,
+  "artifacts": [
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.7-200张试分类使用说明.txt",
+      "bytes": 2182,
+      "sha256": "d21aac31674da2d8910aeaf58537639181164724ff355eb739a40032b4fbf3a1"
+    },
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.7-200张试分类学习版-arm64.apk",
+      "bytes": 371784436,
+      "sha256": "5a1421d44bf6688af6c49051214c6e55c7439907d005e5abfef4ba233beecc03"
+    },
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.7-试分类流程验证记录.json",
+      "bytes": 6160,
+      "sha256": "b7c3fee93506a3de90037a671cd7cdf9736ebc05a29946cc1c831fce70e2f9eb"
+    }
+  ],
+  "history_note": "Imported now from preserved delivery archives; not original development-time Git history. APK binaries are not uploaded; their original digests are retained."
+}

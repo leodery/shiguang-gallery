@@ -29,3 +29,5 @@ Revision personal.4: local correction-example memory, conservative similarity le
 Revision personal.5: full content SHA256 duplicate candidates, inset visual descriptors, explicit similar/dissimilar pair memory and constrained clusters. No automatic deletion or pair-feedback generalization.
 
 Revision personal.6: batch photo selection with protected-image/group/limit checks; user-labelled people subcategories and nested destinations; stateful outlined/ripple buttons and actionable history rows. No new identity recognition model.
+
+Revision personal.7: persisted 200-photo pilot, grouped and selected confirmations saved as correction examples, release gate, remainder pass epoch/resume, focused review and explicit failed-sample replacement. No encoder weight update.
