@@ -1,0 +1,25 @@
+{
+  "version": "personal.5",
+  "summary": "SHA256重复校验、相似判断记忆与约束分组",
+  "source_archive": "ReFra-拾光整理-5.2.2-personal.5-新增模块源码与构建脚本.zip",
+  "source_sha256": "c0ebeccc5b9597f66a40be96e2b02991a313c904c6f04ae309004ac9b036e216",
+  "source_files": 40,
+  "artifacts": [
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.5-重复相似使用说明.txt",
+      "bytes": 1732,
+      "sha256": "edf7ece0d8abc08bab266820c9de9e98023d995cc7c4afd3d17a995923d384a2"
+    },
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.5-重复相似纠正版-arm64.apk",
+      "bytes": 371772148,
+      "sha256": "27c7f53d685c1bc523ea30adb464b66538d8a9a8ac8bc01c8284da96616ca36a"
+    },
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.5-重复相似验证记录.json",
+      "bytes": 4836,
+      "sha256": "e2655a678a7a764a6d084d9df4f1c6a6c241c67697ac5186781ecd8bae7a1776"
+    }
+  ],
+  "history_note": "Imported now from preserved delivery archives; not original development-time Git history. APK binaries are not uploaded; their original digests are retained."
+}

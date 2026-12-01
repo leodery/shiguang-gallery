@@ -1,6 +1,6 @@
 package cn.shiguang.refra;
 
-/** Pure Java feature matching. Groups use a fixed representative, never chaining matches. */
+/** Pure Java feature matching. Candidate edges are clustered by ClusterIndex, with optional pair constraints. */
 public final class Similarity {
     public static long hash(int[] gray9x8) {
         long h=0; for(int y=0;y<8;y++) for(int x=0;x<8;x++) {

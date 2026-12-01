@@ -25,3 +25,5 @@ Personal revision 2: the review module now executes bundled CLIP image inference
 Personal revision 3: explicit preview and MediaStore write authorization for same-volume physical folder moves; per-file preflight and post-move verification; SQLite intent/result journal; manual recovery of interrupted jobs; guarded restore to original folders; classification-cache migration. No automatic permanent deletion or re-encoding.
 
 Revision personal.4: local correction-example memory, conservative similarity learning, review/history/removal and reclassification; taxonomy and uncertainty changes. No encoder weight training.
+
+Revision personal.5: full content SHA256 duplicate candidates, inset visual descriptors, explicit similar/dissimilar pair memory and constrained clusters. No automatic deletion or pair-feedback generalization.

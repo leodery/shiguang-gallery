@@ -19,6 +19,7 @@ final class PhotoPager {
         if(group!=null){LinearLayout actions=new LinearLayout(a);keep=a.button("",this::toggle,false);only=a.button("只留这张",this::keepOnly,true);actions.addView(keep,new LinearLayout.LayoutParams(0,a.dp(48),1));actions.addView(only,new LinearLayout.LayoutParams(0,a.dp(48),1));root.addView(actions);}
         live=a.button("在系统相册查看实况",this::openSystem,false);root.addView(live);
         Button edit=a.button("修图 / ReFra 编辑",()->{ReviewActivity.Photo p=items.get(index);dialog.dismiss();a.openEditor(p);},false);root.addView(edit);
+        root.addView(a.button("纠正相似判断 / 设置参照",()->a.similarities.correct(items.get(index),dialog::dismiss),false));
         root.addView(a.button("改分类 / 标记待复核",()->a.ai.correct(items.get(index),this::refresh),false));
         root.addView(a.button("返回列表",dialog::dismiss,false));dialog.setContentView(root);dialog.setOnDismissListener(v->{shown=false;token++;image.setPhoto(null);if(current!=null){current.recycle();current=null;}a.render();});dialog.show();shown=true;root.requestApplyInsets();load();}
     void move(int direction){int target=index+direction;if(target<0||target>=items.size()){a.toast(target<0?"已经是第一张":"已经是最后一张");return;}index=target;load();}
