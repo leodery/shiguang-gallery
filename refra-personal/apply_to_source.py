@@ -17,6 +17,12 @@ def main():
     if backup.exists():raise SystemExit('Manifest backup already exists')
     backup.write_bytes(original);target.parent.mkdir(parents=True,exist_ok=True)
     shutil.copytree(root/'src/cn/shiguang/refra',target)
+    for asset in (root/'assets').rglob('*'):
+        if asset.is_file():
+            destination=upstream/'app/src/main/assets'/asset.relative_to(root/'assets')
+            destination.parent.mkdir(parents=True,exist_ok=True)
+            if destination.exists() and destination.read_bytes()!=asset.read_bytes():raise SystemExit('Existing category assets differ; not overwriting')
+            shutil.copy2(asset,destination)
     manifest.write_bytes(ET.tostring(modified,encoding='utf-8',xml_declaration=True))
     print('Module applied. Original manifest backed up. Use the upstream documented Gradle/NDK toolchain for a full source build.')
 if __name__=='__main__':main()

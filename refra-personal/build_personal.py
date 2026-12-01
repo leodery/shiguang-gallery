@@ -29,8 +29,8 @@ def modify_manifest(xml):
                     if category.get(android('name'))=='android.intent.category.LAUNCHER':intent.remove(category)
     if not found:raise RuntimeError('Upstream launcher changed; inspect before patching')
     # Honest, human-visible fork version. Never increase upstream minimum SDK.
-    root.set(android('versionName'),'5.2.2-shiguang.1')
-    root.set(android('versionCode'),'5220141')
+    root.set(android('versionName'),'5.2.2-shiguang.2')
+    root.set(android('versionCode'),'5220142')
     if app.find("activity[@{%s}name='cn.shiguang.refra.ReviewActivity']"%NS) is not None:raise RuntimeError('Module already installed')
     activity=ET.SubElement(app,'activity',{android('name'):'cn.shiguang.refra.ReviewActivity',android('label'):'ReFra 拾光整理',android('exported'):'true',android('launchMode'):'singleTop',android('configChanges'):'orientation|screenSize',android('theme'):'@android:style/Theme.Material.Light.NoActionBar',android('enableOnBackInvokedCallback'):'false'})
     launch=ET.SubElement(activity,'intent-filter')
@@ -114,6 +114,8 @@ def main():
         for name in ['NOTICE.txt','licenses/REFRA-APACHE-2.0.txt']:
             path=root/name
             if path.exists():target.write(path,'assets/shiguang-module/'+name,compress_type=zipfile.ZIP_DEFLATED)
+        for asset in sorted((root/'assets').rglob('*')):
+            if asset.is_file():target.write(asset,asset.relative_to(root).as_posix(),compress_type=zipfile.ZIP_DEFLATED)
     aligned=build/'personal-aligned.apk'
     run(tools/'zipalign.exe','-P','16','-f','4',unsigned,aligned)
     signing=root/'signing';signing.mkdir(exist_ok=True);password=signing/'password.txt';key=signing/'personal.p12'

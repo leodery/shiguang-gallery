@@ -1,0 +1,25 @@
+{
+  "version": "personal.2",
+  "summary": "真实离线CLIP自动分类",
+  "source_archive": "ReFra-拾光整理-5.2.2-personal.2-新增模块源码与构建脚本.zip",
+  "source_sha256": "af8fc7870fc0a510d81521621b62159413ce6558b80e6a1cc63f3c0293f5cef0",
+  "source_files": 27,
+  "artifacts": [
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.2-自动分类使用说明.txt",
+      "bytes": 9780,
+      "sha256": "83a942e275f191f9206481388275c400f19883b7e93de8c6c4100c892f1983b8"
+    },
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.2-自动分类修正版-arm64.apk",
+      "bytes": 371747572,
+      "sha256": "9fbeb4c56a5e41f3ecaeac300954372c25d394edd0a7ed87dae8bfba9be40c68"
+    },
+    {
+      "file": "ReFra-拾光整理-5.2.2-personal.2-自动分类验证记录.json",
+      "bytes": 2152,
+      "sha256": "5b78c77ee48181e5ab3768574f4fc8820cfa03ecbd39b692e9f5e34f2036ce1d"
+    }
+  ],
+  "history_note": "Imported now from preserved delivery archives; not original development-time Git history. APK binaries are not uploaded; their original digests are retained."
+}

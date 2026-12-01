@@ -19,3 +19,5 @@ not a complete rebuild of the upstream Gradle/C++ project. Full source of the
 extension and the reproducible packaging script accompany this delivery.
 Existing third-party model and library licenses continue to apply.
 No endorsement by the original authors is implied. Provided AS IS.
+
+Personal revision 2: the review module now executes bundled CLIP image inference directly, using precomputed category text embeddings from the same bundled text encoder; adds local progress, automatic tags, pause/resume by cached results, and uncertain-result review. No model retraining.

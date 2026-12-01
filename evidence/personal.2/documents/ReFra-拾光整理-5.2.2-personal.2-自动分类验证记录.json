@@ -1,0 +1,76 @@
+{
+  "base_sha256": "b6e6f26fef0eb8991f96d34a809841ce1f40a622821d536d2e41253780486465",
+  "output_sha256": "9fbeb4c56a5e41f3ecaeac300954372c25d394edd0a7ed87dae8bfba9be40c68",
+  "added_dex": "classes3.dex",
+  "retained_entries": 882,
+  "method": "Retain official offline WithML arm64 APK payload; compile and add independent Java review activity; rebuild manifest and re-sign. Not a full upstream Gradle build.",
+  "date": "2026-11-30",
+  "upgrade_signer_matches_personal_1": true,
+  "zip_crc_pass": true,
+  "retained_upstream_payload_entries": 882,
+  "category_count": 10,
+  "actual_inference_samples": [
+    {
+      "sample": "tiger.jpg",
+      "top3": [
+        {
+          "category": "宠物动物",
+          "score": 0.15716
+        },
+        {
+          "category": "服饰物品",
+          "score": 0.13564
+        },
+        {
+          "category": "文档票据",
+          "score": 0.13533
+        }
+      ],
+      "review": true
+    },
+    {
+      "sample": "cats.jpg",
+      "top3": [
+        {
+          "category": "宠物动物",
+          "score": 0.201
+        },
+        {
+          "category": "服饰物品",
+          "score": 0.17702
+        },
+        {
+          "category": "人物",
+          "score": 0.1649
+        }
+      ],
+      "review": false
+    },
+    {
+      "sample": "synthetic-receipt.png",
+      "top3": [
+        {
+          "category": "文档票据",
+          "score": 0.22609
+        },
+        {
+          "category": "服饰物品",
+          "score": 0.21772
+        },
+        {
+          "category": "建筑街景",
+          "score": 0.21342
+        }
+      ],
+      "review": true
+    }
+  ],
+  "additional_matching_checks": 4,
+  "source_manifest_tests": 7,
+  "binary_manifest_tests": 6,
+  "previous_share_and_clustering_checks": 20,
+  "actual_base_runtime_method_names_verified": true,
+  "android_device_or_emulator_runtime_tested": false,
+  "has_internet_permission": false,
+  "fix": "Review UI now directly invokes bundled visual ONNX encoder and persists inferred category labels. No longer just manual label editing."
+}
